@@ -67,6 +67,3 @@ cybersecurity-ml/
 ├── Dockerfile
 └── requirements.txt
 ```
-
-## 👩‍💻 Autore
-Nives — percorso verso ML Engineer
