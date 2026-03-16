@@ -21,3 +21,9 @@ __pycache__/
 # Windows
 Thumbs.db
 Desktop.ini
+
+# MLflow runs
+notebooks/mlruns/
+
+# MLflow database
+*.db
