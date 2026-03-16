@@ -1,0 +1,23 @@
+# Dataset — troppo grandi per GitHub
+data/
+
+# Ambiente virtuale
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# MLflow database
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
